@@ -66,12 +66,13 @@
 | 项目 / 仓库 | 定位与我的贡献 | 核心可核验亮点 | 在线体验 / 状态 |
 | :--- | :--- | :--- | :--- |
 | **[Aomen_Paranormal_Records](https://github.com/leo63772558/Aomen_Paranormal_Records)** | 独立游戏制作人与全栈主程<br><sub>团队「菜農子弟」5 人 · 53 commits</sub> | `Godot 4.7.2` · **39,763 行 GDScript** · 29 条粤语配音 · 684 KB Noto Serif 子集 · 76 脚本 400+ 回归 | [🌐 itch.io 在线试玩](https://leo63772558.itch.io/)<br>🏆 MAKERS「最佳美术奖」 |
+| **[soa-distributed-services](https://github.com/leo63772558/soa-distributed-services)** | 分布式服务与 XML 处理全栈架构<br><sub>个人独立完成 · 零外部框架</sub> | JDK 8 **JAX-WS SOAP 三服务组合**（`:8081/:8082/:8083`）+ **SOAP Header 鉴权** + **52 条 E2E 自测** + 5 模块 XSD/XSLT/SAX | 📦 公开工程代表作 |
 | **[cbhXSQ1 / movielens_agent](https://github.com/cbhXSQ1/movielens_agent_for_big_data_analysis)** | Agent 层主负责人（第 5 节）<br><sub>团队 307 commits · 本人 66 commits</sub> | `LangGraph` + `Hadoop 3.3.6` · 115 万行清洗 · 97.28 万评分边 · Louvain Q=0.534 · **621 passed** | ✅ 三轮全线收口 |
 | **[game-mbti-h5](https://github.com/leo63772558/game-mbti-h5)** | 腾讯光子营 9 人组长（GPTI-H5）<br><sub>统筹协同 · 埋点对接 · 上线汇报</sub> | 零框架静态 H5 + **CloudBase 全链路看板** + **79 项 Node 测试** · 328 PV / 63.2% 完成 / 38.5% 分享 | [🌐 Vercel 预览入口](https://demo-phi-pearl.vercel.app) |
 | **[javaprojects](https://github.com/leo63772558/javaprojects)** | CS 底层系统个人全栈训练<br><sub>Java Maven 多模块 · 649 文件</sub> | **HW01–08 Lisp/Scheme 解释器** · **HW09–14 教学版 JVM `seecjvm`** · LLM 资源调度器 | 📦 公开代码档案 |
 | **[JIMMYCAI-CN / game-](https://github.com/JIMMYCAI-CN/game-)** | Roblox《躲避球刺客》核心开发<br><sub>Lua 客户端/服务端 · 12 commits</sub> | 0.08s 完美格挡 & 刀反弹 · 9 类 3D VFX 球体 · R15 动画 Bot AI · 禅意樱花大厅 | 🎮 Roblox Studio |
 
-> 🔒 **科研与涉赛保密仓说明**：大创（CED-GraphRAG）、APMCM（`apmcm-2026`）、数维杯（`swbmcm-2026-race`）及《法律论证系统》（SRS v1.2 36 页 + Gitee 4 commits）因含申报个人资料、团队协同边界或处于待评奖周期，部分设为私有或待脱敏公开。
+> 🔒 **科研与涉赛保密仓说明**：大创（`dachuang-graphrag-poison-defense` 含同学暂存名单与申报材料）、APMCM（`leo-2026`）、数维杯（`swbmcm-2026-race`）、《法律论证系统》（SRS v1.2 36 页 + Gitee）等均已设为私有或待脱敏/出奖后择机开源。
 
 ---
 
