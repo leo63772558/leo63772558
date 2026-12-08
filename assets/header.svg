@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260" role="img" aria-label="Leo Lei - NJU Software Engineering Profile Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111C38" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <radialGradient id="glowL" cx="18%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowR" cx="85%" cy="55%" r="40%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.8" opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Base & Grid -->
+  <rect width="1200" height="260" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="260" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glowL)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glowR)" />
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Subtle Animated GraphRAG Network Visual (Right Side) -->
+  <g stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.4" fill="none">
+    <line x1="870" y1="68" x2="965" y2="112" />
+    <line x1="965" y1="112" x2="1085" y2="76" />
+    <line x1="965" y1="112" x2="1028" y2="195" />
+    <line x1="1085" y1="76" x2="1132" y2="155" />
+    <line x1="1028" y1="195" x2="1132" y2="155" />
+    <line x1="870" y1="68" x2="848" y2="168" />
+    <line x1="848" y1="168" x2="965" y2="112" />
+    <line x1="848" y1="168" x2="1028" y2="195" />
+  </g>
+  <g>
+    <circle cx="870" cy="68" r="5" fill="#38BDF8" opacity="0.85">
+      <animate attributeName="r" values="4.5;6.5;4.5" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="965" cy="112" r="7" fill="#818CF8" opacity="0.9">
+      <animate attributeName="opacity" values="0.95;0.55;0.95" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1085" cy="76" r="5" fill="#C084FC" opacity="0.85" />
+    <circle cx="1132" cy="155" r="5.5" fill="#38BDF8" opacity="0.8">
+      <animate attributeName="r" values="5;7;5" dur="4.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1028" cy="195" r="5" fill="#818CF8" opacity="0.8" />
+    <circle cx="848" cy="168" r="4.5" fill="#38BDF8" opacity="0.7" />
+    <circle cx="965" cy="112" r="14" fill="none" stroke="#818CF8" stroke-width="1" opacity="0.35">
+      <animate attributeName="r" values="11;19;11" dur="3.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.45;0.05;0.45" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Status Pill -->
+  <g transform="translate(54, 42)">
+    <rect width="388" height="28" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <circle cx="16" cy="14" r="4.5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="30" y="18.5" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12.5" fill="#E2E8F0" font-weight="600">
+      NJU SOFTWARE ENG (2025) · GPA 4.05/5.0 · MACAU SAR
+    </text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="54" y="128" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',system-ui,sans-serif" font-size="44" font-weight="800" fill="#F8FAFC" letter-spacing="0.5">
+    李丞渊 · <tspan fill="url(#accent)">Leo Lei</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="56" y="164" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',system-ui,sans-serif" font-size="18" fill="#94A3B8" font-weight="500">
+    Data &amp; AI Security  ×  LangGraph &amp; Distributed Systems  ×  Full-Stack Game Dev
+  </text>
+
+  <!-- Highlight Chips -->
+  <g transform="translate(54, 192)" font-family="'Segoe UI','PingFang SC',sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="178" height="30" rx="8" fill="#0F2942" stroke="#0284C7" stroke-width="1" />
+    <text x="14" y="19.5" fill="#38BDF8">🛡 CED-GraphRAG (大创)</text>
+
+    <rect x="190" y="0" width="224" height="30" rx="8" fill="#1E1B4B" stroke="#6366F1" stroke-width="1" />
+    <text x="204" y="19.5" fill="#A5B4FC">🏆 MAKERS 决赛 12 强 &amp; 美术奖</text>
+
+    <rect x="426" y="0" width="176" height="30" rx="8" fill="#2A1438" stroke="#A855F7" stroke-width="1" />
+    <text x="440" y="19.5" fill="#D8B4FE">🎮 腾讯光子光核共创营</text>
+
+    <rect x="614" y="0" width="214" height="30" rx="8" fill="#0B2E26" stroke="#10B981" stroke-width="1" />
+    <text x="628" y="19.5" fill="#6EE7B7">⚙️ Hadoop + JAX-WS + Godot</text>
+  </g>
+</svg>

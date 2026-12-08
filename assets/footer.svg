@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="100%" height="72" role="img" aria-label="Footer Banner">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="fline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="72" rx="12" fill="url(#fbg)" />
+  <rect x="0" y="0" width="1200" height="2" fill="url(#fline)" />
+  <text x="600" y="34" text-anchor="middle" font-family="'Segoe UI','PingFang SC',sans-serif" font-size="13.5" fill="#CBD5E1" font-weight="600">
+    Building trustworthy AI pipelines &amp; atmospheric interactive worlds · Nanjing / Macau SAR
+  </text>
+  <text x="600" y="54" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#64748B">
+    251880040@smail.nju.edu.cn  ·  https://leo63772558.itch.io/  ·  https://github.com/leo63772558
+  </text>
+</svg>
