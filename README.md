@@ -108,6 +108,14 @@
 <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=leo63772558&theme=tokyonight" alt="Profile Summary" />
 <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=leo63772558&theme=tokyonight" alt="Most Commit Language" />
 
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leo63772558/leo63772558/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leo63772558/leo63772558/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/leo63772558/leo63772558/output/github-snake.svg" width="100%" />
+</picture>
+
 </div>
 
 ---
