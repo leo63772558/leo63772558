@@ -37,7 +37,7 @@
       <h3>🎮 游戏获奖与大厂实战</h3>
       <ul>
         <li><b>《澳诡实录》制作人 & 全栈主程</b>：<b>第十届 MAKERS 游戏开发大赛（南大 × 网易雷火）决赛 12 强 &「最佳美术奖」</b>；39,763 行 GDScript、29 条纯港澳粤语配音、76 脚本 400+ 测试、WebGL2 上线 <a href="https://leo63772558.itch.io/">itch.io</a>。</li>
-        <li><b>腾讯光子「光核高校共创营」</b>：4 月入营实战训练生，产出 MOBA「空痕」/ CS2「永恒匠造」/《我的美职篮梦》1.2 万字案 + <b>React/TS 可玩 Demo</b>，9 人组长协同上线 <b>GPTI-H5</b>，凭作品获 <b>6-26 腾讯项目实习生直邀初试</b> 并获结营证书。</li>
+        <li><b>腾讯光子「光核高校共创营」</b>：4 月入营实战训练生，产出 MOBA「空痕」/ CS2「永恒匠造」/《我的美职篮梦》1.2 万字系统叙事策划案，9 人组长协同上线 <b>GPTI-H5</b>，凭作品获 <b>6-26 腾讯项目实习生直邀初试</b> 并获结营证书。</li>
       </ul>
     </td>
   </tr>
@@ -71,7 +71,7 @@
 | **[javaprojects](https://github.com/leo63772558/javaprojects)** | CS 底层系统个人全栈训练<br><sub>Java Maven 多模块 · 649 文件</sub> | **HW01–08 Lisp/Scheme 解释器** · **HW09–14 教学版 JVM `seecjvm`** · LLM 资源调度器 | 📦 公开代码档案 |
 | **[JIMMYCAI-CN / game-](https://github.com/JIMMYCAI-CN/game-)** | Roblox《躲避球刺客》核心开发<br><sub>Lua 客户端/服务端 · 12 commits</sub> | 0.08s 完美格挡 & 刀反弹 · 9 类 3D VFX 球体 · R15 动画 Bot AI · 禅意樱花大厅 | 🎮 Roblox Studio |
 
-> 🔒 **科研与涉赛保密仓说明**：大创（CED-GraphRAG）、APMCM（`apmcm-2026`）、数维杯（`swbmcm-2026-race`）、《法律论证系统》（SRS v1.2 36 页 + Gitee 4 commits）及 Android 定位保活研究（`gogogo` 17 commits）因含申报个人资料、团队协同边界或处于待评奖周期，部分设为私有或待脱敏公开。
+> 🔒 **科研与涉赛保密仓说明**：大创（CED-GraphRAG）、APMCM（`apmcm-2026`）、数维杯（`swbmcm-2026-race`）及《法律论证系统》（SRS v1.2 36 页 + Gitee 4 commits）因含申报个人资料、团队协同边界或处于待评奖周期，部分设为私有或待脱敏公开。
 
 ---
 
